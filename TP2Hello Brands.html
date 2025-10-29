@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello Brands - Portafolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;600;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'DM Sans', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1e1e1e;
+            color: #f6bbe8;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+        .hero {
+            background: linear-gradient(135deg, #1e1e1e 0%, #2a2a2a 100%);
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        .hero h1 {
+            font-size: 3em;
+            margin: 0;
+            font-weight: 700;
+            color: #ffffff;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .hero p {
+            font-size: 1.2em;
+            margin: 10px 0;
+            font-weight: 300;
+            color: #f6bbe8;
+            font-family: 'DM Sans', sans-serif;
+        }
+        nav {
+            background-color: #2a2a2a;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: #f6bbe8;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+            font-family: 'DM Sans', sans-serif;
+        }
+        nav a:hover {
+            color: #ffffff;
+        }
+        section {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 40px;
+            background-color: rgba(42, 42, 42, 0.8);
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+        h2 {
+            color: #ffffff;
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: 600;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .team-member {
+            text-align: center;
+            padding: 20px;
+            border: 1px solid #f6bbe8;
+            border-radius: 8px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .team-member:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(246, 187, 232, 0.3);
+        }
+        .team-member img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+        }
+        .team-member a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+            font-family: 'DM Sans', sans-serif;
+        }
+        .team-member a:hover {
+            color: #f6bbe8;
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 20px;
+            justify-content: center;
+        }
+        .project {
+            text-align: center;
+            padding: 20px;
+            border: 1px solid #f6bbe8;
+            border-radius: 8px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .project:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(246, 187, 232, 0.3);
+        }
+        .project img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .project iframe {
+            width: 100%;
+            height: 180px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .project a {
+            color: #f6bbe8;
+            text-decoration: none;
+            font-weight: 600;
+            font-family: 'DM Sans', sans-serif;
+        }
+        .project a:hover {
+            color: #ffffff;
+        }
+        .personal-projects {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 15px;
+        }
+        .personal-projects img {
+            width: 150px;
+            height: auto;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+        .personal-projects img:hover {
+            transform: scale(1.05);
+        }
+        footer {
+            background-color: #2a2a2a;
+            color: #f6bbe8;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-family: 'DM Sans', sans-serif;
+        }
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2em;
+            }
+            .hero p {
+                font-size: 1em;
+            }
+            section {
+                padding: 20px;
+            }
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+            .personal-projects {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="hero-content">
+            <h1>Hello Brands</h1>
+            <p>Portafolio de Comunicación Digital Convergente - Grupo 6</p>
+        </div>
+    </div>
+    <nav>
+        <a href="#nosotros">Sobre Nosotras</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Muchas Gracias</a>
+    </nav>
+    
+    <section id="nosotros">
+        <h2>Sobre Nosotras</h2>
+        <p>En la Facultad de Humanidades Y Ciencias Sociales, somos un equipo de 5 jóvenes estudiantes de 3er año de la carrera de "Comunicación Digital Convergente". Nos especializamos en crear identidades visuales, campañas publicitarias y experiencias digitales que conectan emocionalmente con el público y cumplen con los objetivos comerciales de nuestros clientes.</p>
+    </section>
+    
+    <section id="equipo">
+        <h2>Equipo de Trabajo</h2>
+        <div class="team-grid">
+            <div class="team-member">
+                <img src="https://i.postimg.cc/JnXds98m/IMG-20250711-WA0030-2.jpg" alt="María José Amador">
+                <h3>María José Amador</h3>
+                <p>Apasionada por el lado artístico y la creación de contenido. Me gusta explorar nuevas formas de comunicar, combinando creatividad, expresión y pensamiento crítico.</p>
+                <p><strong>Contacto:</strong> mariajoseamador07@gmail.com</p>
+            </div>
+            <div class="team-member">
+                <img src="https://i.postimg.cc/y8VqwYHp/IMG-20251023-WA0125.jpg" alt="Natali Brisa Guitian">
+                <h3>Natali Brisa Guitian</h3>
+                <p>Me interesa crear y difundir contenidos digitales, buscando informar, contar historias, promocionar proyectos que conecte con distintos públicos.</p>
+                <p><strong>Contacto:</strong> natbri3005@gmail.com</p>
+            </div>
+            <div class="team-member">
+                <img src="https://i.postimg.cc/CzpZJBtH/foto-orginal.jpg" alt="Pilar Iramay Tarifa">
+                <h3>Pilar Iramay Tarifa</h3>
+                <p>Me interesa el diseño visual, la comunicación creativa y la construcción de identidades que transmitan estilo y propósito.</p>
+                <p><strong>Contacto:</strong> pilartarifa3@gmail.com</p>
+            </div>
+            <div class="team-member">
+                <img src="https://i.postimg.cc/L5rh6gmN/eba04f483081ad4068f56dc32b98674a-0.jpg" alt="Maia Rojas">
+                <h3>Maia Rojas</h3>
+                <p>Me apasiona crear y dar vida a contenidos digitales. A través del diseño web, la edición de video y la gestión de redes.</p>
+                <p><strong>Contacto:</strong> rojsmai@gmail.com</p>
+            </div>
+            <div class="team-member">
+                <img src="https://i.postimg.cc/56N20BFc/IMG-20220915-WA0022.jpg" alt="Florencia Soria">
+                <h3>Florencia Soria</h3>
+                <p>Me interesa el enfoque audiovisual, campo en donde busco combinar creatividad y técnica para contar historias de manera efectiva.</p>
+                <p><strong>Contacto:</strong> florsriia04@gmail.com</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="proyectos">
+        <h2>Nuestros Proyectos</h2>
+        <div class="projects-grid">
+            <div class="project">
+                <iframe src="https://www.youtube.com/embed/vzUJz8DVd7k" title="Video Documental" allowfullscreen></iframe>
+                <h3>Video Documental</h3>
+                <p>Documentales informativos y emocionales para diversos públicos.</p>
+            </div>
+            <div class="project">
+                <h3>Cuña Publicitaria</h3>
+                <p>Creación de anuncios impactantes para campañas publicitarias.</p>
+                <a href="https://on.soundcloud.com/geGpz" target="_blank">Escuchar en SoundCloud</a>
+            </div>
+            <div class="project">
+                <h3>Proyectos de Pilar</h3>
+                <p>Diseños visuales creativos y estratégicos.</p>
+                <div class="personal-projects">
+                    <img src="https://i.postimg.cc/v1Yfhg4p/MACA-A4.png" alt="MACA-A4">
+                    <img src="https://i.postimg.cc/tZgdqZy6/MENTA.png" alt="MENTA">
+                </div>
+            </div>
+            <div class="project">
+                <h3>Proyectos de Maia</h3>
+                <p>Desarrollo de páginas web funcionales y atractivas.</p>
+                <a href="https://laguiafrailepintado.blogspot.com/?m=1&zx=d098bdf71303fbf7" target="_blank"><i class="fas fa-globe"></i> Ver Página Web</a>
+            </div>
+        </div>
+    </section>
+    
+    <section id="contacto">
+        <h2>Muchas Gracias</h2>
+        <p>Muchas gracias por explorar nuestro portafolio. Estamos listos para nuevos desafíos. ¡Contáctanos para colaborar!</p>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 Hello Brands. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
